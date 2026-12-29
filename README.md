@@ -4,6 +4,8 @@ An unofficial native Windows and Linux port of the original Xbox version of Disn
 
 This port was created using the [Xbox XBE Recomp](https://github.com/TGP482/XboxXBE-Recomp) tool.
 
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+
 > [!NOTE]
 > This project does not include any game assets. You must provide the files from your own legally acquired copy of the game to install or build.
 
@@ -19,6 +21,10 @@ Download the latest version from [Releases](https://github.com/jeremybris/Haunte
 - Quit Game on the title screen closes the game. When paused, Quit asks first: Yes goes to the title screen, Quit to Desktop closes the game.
 
 To use a disc image where it is, instead of the `assets` folder, start the game with `--game`: `HauntedMansion.exe --game "D:\Games\Haunted Mansion.iso"`.
+
+### With RecompLauncher
+
+Each release carries a `recomplauncher.json`, so [RecompLauncher](https://recomplauncher.com) can ask for your disc image, compile the game's code and show the port's settings on the game's page. Everything the game writes then goes into the launcher's `recompdata` folder.
 
 ## Features
 
@@ -124,7 +130,9 @@ Checked with scripted input on Direct3D 12: the title screen, the slot list, a n
 
 The Windows release archive was unpacked into a new folder, compiled the game's code from a disc image and ran to the slot list. The Linux archive did the same on Ubuntu under WSL and ran the title screen and one room, on a hidden display with Vulkan drawn by the processor. It has not run on a real graphics card, desktop or Steam Deck.
 
-Not checked yet: any longer play, finishing a room, moving from one room to the next, bosses, the ending, saving at a save point, a real controller and rumble, real key presses, frame rates above 60, RecompLauncher, and Linux sound and input.
+The setup step and Play were run with the arguments and environment RecompLauncher gives them, on Windows and from an unpacked AppImage on Ubuntu under WSL, but not from the launcher itself.
+
+Not checked yet: any longer play, finishing a room, moving from one room to the next, bosses, the ending, saving at a save point, a real controller and rumble, real key presses, frame rates above 60, the RecompLauncher app itself, and Linux sound and input.
 
 Known: the time shown on a save is universal time, not local time.
 
