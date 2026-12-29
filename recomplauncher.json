@@ -2,16 +2,19 @@
   "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
   "format": 1,
   "name": "Disney's The Haunted Mansion (Xbox) - Recompiled",
+  "repo": "jeremybris/HauntedMansion-Recompiled",
   "inputs": [
     {
       "id": "game",
+      "role": "game",
       "label": "Your disc image (.iso) of Disney's The Haunted Mansion (USA) for the original Xbox, or a folder of its files with default.xbe",
-      "help": "Made from your own disc. A game-partition image (XISO) works. Other releases are not supported.",
+      "help": "Made from your own disc. A full disc dump and a game-partition image (XISO) both work. Other releases are not supported.",
       "formats": [{"type": "file", "extensions": ["iso"]}, {"type": "folder"}],
-      "check": {"xdvdfs": "default.xbe", "file": "default.xbe"}
+      "check": {"xdvdfs": "default.xbe", "file": "default.xbe"},
+      "dumps": [{"name": "USA", "size": 7825162240, "crc32": "9bb08470"}]
     }
   ],
-  "start": {"program": ["HauntedMansion.exe", "HauntedMansion.AppImage", "HauntedMansion"], "args": ["--game={input:game}"]},
+  "start": {"program": ["HauntedMansion.exe", "HauntedMansion.AppImage", "HauntedMansion"], "args": ["--game={input:game}"], "opens": "game"},
   "prepare": {
     "program": ["HauntedMansion.exe", "HauntedMansion.AppImage", "HauntedMansion"],
     "args": ["--prepare", "--game={input:game}"],
