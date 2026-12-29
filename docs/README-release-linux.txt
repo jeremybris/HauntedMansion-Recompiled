@@ -17,8 +17,8 @@ shows while it works; it takes a few minutes and happens only once.
 
 To use a disc image where it is, without copying it:  ./HauntedMansion --game "/path/HauntedMansion.iso"
 
-If you have an AppImage instead (one can be made from the source): make it executable, put your disc image
-into a folder named "assets" beside it, and start it.
+If you have the AppImage instead: make it executable (chmod +x), put your disc image into a folder named
+"assets" beside it, and start it. It needs FUSE; without it, start it with --appimage-extract-and-run.
 
 
 REQUIREMENTS

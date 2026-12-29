@@ -16,6 +16,7 @@ Download the latest version from [Releases](https://github.com/jeremybris/Haunte
 - Extract the whole archive into a folder of its own.
 - Put your copy of the USA release in the `assets` folder beside the program. This can be a disc image (`.iso`), or the extracted files. Other releases are not supported.
 - Run `HauntedMansion.exe`, or `./HauntedMansion` on Linux. The first start compiles the game's code from your copy, which takes a few minutes and only happens once.
+  - On Linux there is also an AppImage: make it executable, and put your copy in an `assets` folder beside it. It keeps its saves and settings in `~/.local/share/HauntedMansion`.
 - Options > Recomp Settings, on the title screen or when paused, opens the port's settings: resolution, widescreen and the rest. F10 opens them anywhere. B, Esc or F10 closes them.
   - Controller: D-pad or left stick to move and change, A for the next value, B to go back. A new monitor, display mode or resolution waits for X or the Apply button. Everything else applies at once.
 - Quit Game on the title screen closes the game. When paused, Quit asks first: Yes goes to the title screen, Quit to Desktop closes the game.
