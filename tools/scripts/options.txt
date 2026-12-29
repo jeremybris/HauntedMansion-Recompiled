@@ -1,0 +1,8 @@
+# through the logos to the title, then into Options and its pages
+12 12.2 START
+15 15.2 START
+18 18.2 START
+21 21.2 START
+25 25.2 DOWN
+26 26.2 A
+30 30.2 A

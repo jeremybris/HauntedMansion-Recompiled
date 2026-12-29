@@ -1,0 +1,9 @@
+# with skip_intro: from the title into a new game in the first slot
+10 10.2 START
+14 14.2 A
+19 19.2 A
+24 24.2 UP
+26 26.2 A
+31 31.2 A
+36 36.2 A
+41 41.2 A

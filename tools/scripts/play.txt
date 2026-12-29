@@ -1,0 +1,12 @@
+# in a room (tools/test.sh with a level): walk, look, fire, the buttons
+16 19 LS_UP
+19 20 LS_RIGHT
+21 23 RS_RIGHT
+24 25 RT
+27 27.3 A
+29 29.3 B
+31 31.3 X
+33 33.3 Y
+35 36 LT
+38 38.3 BACK
+40 40.3 START

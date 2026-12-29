@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=The Haunted Mansion
+Comment=Unofficial native port of the Xbox game; needs your own copy
+Exec=HauntedMansion
+Icon=haunted-mansion
+Categories=Game;
+Terminal=false
