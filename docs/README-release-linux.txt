@@ -73,6 +73,7 @@ CREDITS AND LICENCES
 Built on Xbox XBE Recomp by TGP482 (MIT): https://github.com/TGP482/XboxXBE-Recomp
 The libraries built into the program are listed in compiler/THIRD_PARTY.txt. When the compiler
 folder holds Clang and LLD, they are from the LLVM project (compiler/llvm/LLVM-LICENSE.txt).
+The licences of the libraries they load are in compiler/llvm/licenses.
 libdxcompiler.so is Microsoft's DirectX Shader Compiler. The AppImage starts with the AppImage
 project's runtime (MIT): https://github.com/AppImage/type2-runtime This port's own code is MIT licensed
 (LICENSE.txt). The game belongs to its owners.

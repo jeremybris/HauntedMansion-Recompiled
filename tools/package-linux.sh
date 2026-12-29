@@ -63,6 +63,12 @@ if [ -n "$llvm" ]; then
             { echo "$tool does not look for its libraries in ../lib: this LLVM cannot be bundled as it is."; exit 1; }
     done
     cp "$root/sdk/tools/LLVM-LICENSE.txt" "$stage/compiler/llvm/"
+    # the licences of the bundled libraries, as the system's packages keep them (Debian and Ubuntu)
+    mkdir "$stage/compiler/llvm/licenses"
+    for lib in "$stage"/compiler/llvm/lib/*; do
+        package="$(dpkg -S "*/$(basename "$lib")" | head -n 1 | cut -d: -f1)"
+        cp -L "/usr/share/doc/$package/copyright" "$stage/compiler/llvm/licenses/$package.txt"
+    done
 fi
 chmod +x "$stage/HauntedMansion" "$stage/compiler/xbe_recomp"
 
